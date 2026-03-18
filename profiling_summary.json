@@ -1,0 +1,758 @@
+{
+  "adverse_events": {
+    "rows": 5732864,
+    "columns": [
+      "study_id",
+      "study_source",
+      "adverse_event_name",
+      "adverse_event_description",
+      "is_serious",
+      "meddra_id",
+      "meddra_id_type"
+    ],
+    "column_stats": {
+      "study_id": {
+        "null_pct": 0.0,
+        "nunique": 427137,
+        "dtype": "str",
+        "sample": "NCT00000125"
+      },
+      "study_source": {
+        "null_pct": 0.0,
+        "nunique": 2,
+        "dtype": "str",
+        "sample": "ClinicalTrials.gov"
+      },
+      "adverse_event_name": {
+        "null_pct": 0.0,
+        "nunique": 145436,
+        "dtype": "str",
+        "sample": "Ocular Serious Adverse Events (OHTS I, June 2002)"
+      },
+      "adverse_event_description": {
+        "null_pct": 18.9,
+        "nunique": 512419,
+        "dtype": "str",
+        "sample": "Organ System: Eye disorders\nNotes: Specific ocular serious adverse events are unknown because they w"
+      },
+      "is_serious": {
+        "null_pct": 18.9,
+        "nunique": 2,
+        "dtype": "object",
+        "sample": "True"
+      },
+      "meddra_id": {
+        "null_pct": 0.0,
+        "nunique": 16946,
+        "dtype": "str",
+        "sample": "None"
+      },
+      "meddra_id_type": {
+        "null_pct": 5.8,
+        "nunique": 3,
+        "dtype": "str",
+        "sample": "PT"
+      }
+    }
+  },
+  "biomarkers": {
+    "rows": 340069,
+    "columns": [
+      "study_id",
+      "study_source",
+      "biomarker_type",
+      "biomarker_name",
+      "biomarker_genes"
+    ],
+    "column_stats": {
+      "study_id": {
+        "null_pct": 0.0,
+        "nunique": 247648,
+        "dtype": "str",
+        "sample": "NCT00991666"
+      },
+      "study_source": {
+        "null_pct": 0.0,
+        "nunique": 2,
+        "dtype": "str",
+        "sample": "ClinicalTrials.gov"
+      },
+      "biomarker_type": {
+        "null_pct": 0.0,
+        "nunique": 16,
+        "dtype": "str",
+        "sample": "Predictive Biomarker (PRD)"
+      },
+      "biomarker_name": {
+        "null_pct": 0.0,
+        "nunique": 5720,
+        "dtype": "str",
+        "sample": "AMD1 mRNA"
+      },
+      "biomarker_genes": {
+        "null_pct": 0.0,
+        "nunique": 5489,
+        "dtype": "str",
+        "sample": "AMD1; AMD"
+      }
+    }
+  },
+  "conditions": {
+    "rows": 8051812,
+    "columns": [
+      "study_source",
+      "study_id",
+      "condition_name",
+      "condition_mesh_id",
+      "condition_mesh_type"
+    ],
+    "column_stats": {
+      "study_source": {
+        "null_pct": 0.0,
+        "nunique": 2,
+        "dtype": "str",
+        "sample": "PubMed"
+      },
+      "study_id": {
+        "null_pct": 0.0,
+        "nunique": 868573,
+        "dtype": "str",
+        "sample": "31266030"
+      },
+      "condition_name": {
+        "null_pct": 0.0,
+        "nunique": 5127,
+        "dtype": "str",
+        "sample": "Syndrome"
+      },
+      "condition_mesh_id": {
+        "null_pct": 0.0,
+        "nunique": 5115,
+        "dtype": "str",
+        "sample": "D013577"
+      },
+      "condition_mesh_type": {
+        "null_pct": 0.0,
+        "nunique": 3,
+        "dtype": "str",
+        "sample": "mesh-list"
+      }
+    }
+  },
+  "disposition": {
+    "rows": 3277181,
+    "columns": [
+      "study_id",
+      "intervention_type",
+      "group_type",
+      "intervention_name",
+      "intervention_description",
+      "study_source",
+      "number_of_subjects"
+    ],
+    "column_stats": {
+      "study_id": {
+        "null_pct": 0.0,
+        "nunique": 1235431,
+        "dtype": "str",
+        "sample": "NCT01605526"
+      },
+      "intervention_type": {
+        "null_pct": 64.4,
+        "nunique": 11,
+        "dtype": "str",
+        "sample": "DRUG"
+      },
+      "group_type": {
+        "null_pct": 3.6,
+        "nunique": 7,
+        "dtype": "str",
+        "sample": "EXPERIMENTAL"
+      },
+      "intervention_name": {
+        "null_pct": 0.1,
+        "nunique": 1978723,
+        "dtype": "str",
+        "sample": "RO5045337"
+      },
+      "intervention_description": {
+        "null_pct": 66.7,
+        "nunique": 659718,
+        "dtype": "str",
+        "sample": "Multiple escalating oral doses, Days 1-5 (1-3) of each 28-day cycle, up to 6 cycles"
+      },
+      "study_source": {
+        "null_pct": 0.0,
+        "nunique": 2,
+        "dtype": "str",
+        "sample": "ClinicalTrials.gov"
+      },
+      "number_of_subjects": {
+        "null_pct": 35.6,
+        "nunique": 15035,
+        "dtype": "float64",
+        "sample": "8.0"
+      }
+    }
+  },
+  "drug_moa": {
+    "rows": 19378,
+    "columns": [
+      "drug_name",
+      "drug_moa_id",
+      "target_name",
+      "target_class",
+      "accession",
+      "gene",
+      "swissprot",
+      "act_value",
+      "act_unit",
+      "act_type",
+      "act_comment",
+      "act_source",
+      "relation",
+      "moa",
+      "moa_source",
+      "act_source_url",
+      "moa_source_url",
+      "action_type",
+      "tdl",
+      "organism"
+    ],
+    "column_stats": {
+      "drug_name": {
+        "null_pct": 0.0,
+        "nunique": 2587,
+        "dtype": "str",
+        "sample": "levobupivacaine"
+      },
+      "drug_moa_id": {
+        "null_pct": 0.0,
+        "nunique": 2587,
+        "dtype": "int64",
+        "sample": "4"
+      },
+      "target_name": {
+        "null_pct": 0.0,
+        "nunique": 2167,
+        "dtype": "str",
+        "sample": "Potassium voltage-gated channel subfamily H member 2"
+      },
+      "target_class": {
+        "null_pct": 0.0,
+        "nunique": 25,
+        "dtype": "str",
+        "sample": "Ion channel"
+      },
+      "accession": {
+        "null_pct": 0.0,
+        "nunique": 3001,
+        "dtype": "str",
+        "sample": "Q12809"
+      },
+      "gene": {
+        "null_pct": 2.1,
+        "nunique": 2500,
+        "dtype": "str",
+        "sample": "KCNH2"
+      },
+      "swissprot": {
+        "null_pct": 0.0,
+        "nunique": 3001,
+        "dtype": "str",
+        "sample": "KCNH2_HUMAN"
+      },
+      "act_value": {
+        "null_pct": 8.3,
+        "nunique": 2567,
+        "dtype": "float64",
+        "sample": "4.89"
+      },
+      "act_unit": {
+        "null_pct": 100.0,
+        "nunique": 0,
+        "dtype": "float64",
+        "sample": null
+      },
+      "act_type": {
+        "null_pct": 8.3,
+        "nunique": 24,
+        "dtype": "str",
+        "sample": "IC50"
+      },
+      "act_comment": {
+        "null_pct": 30.2,
+        "nunique": 6186,
+        "dtype": "str",
+        "sample": "Inhibition of wild-type human ERG channel expressed in HEK293 cells assessed as blockade of potassiu"
+      },
+      "act_source": {
+        "null_pct": 0.0,
+        "nunique": 10,
+        "dtype": "str",
+        "sample": "CHEMBL"
+      },
+      "relation": {
+        "null_pct": 9.6,
+        "nunique": 4,
+        "dtype": "str",
+        "sample": "="
+      },
+      "moa": {
+        "null_pct": 85.9,
+        "nunique": 1,
+        "dtype": "float64",
+        "sample": "1.0"
+      },
+      "moa_source": {
+        "null_pct": 85.9,
+        "nunique": 7,
+        "dtype": "str",
+        "sample": "CHEMBL"
+      },
+      "act_source_url": {
+        "null_pct": 95.4,
+        "nunique": 439,
+        "dtype": "str",
+        "sample": "http://www.accessdata.fda.gov/drugsatfda_docs/label/2009/022276s003lbl.pdf"
+      },
+      "moa_source_url": {
+        "null_pct": 85.9,
+        "nunique": 1827,
+        "dtype": "str",
+        "sample": "https://www.ebi.ac.uk/chembl/compound/inspect/CHEMBL1201193"
+      },
+      "action_type": {
+        "null_pct": 78.5,
+        "nunique": 22,
+        "dtype": "str",
+        "sample": "BLOCKER"
+      },
+      "tdl": {
+        "null_pct": 26.6,
+        "nunique": 27,
+        "dtype": "str",
+        "sample": "Tclin"
+      },
+      "organism": {
+        "null_pct": 0.0,
+        "nunique": 264,
+        "dtype": "str",
+        "sample": "Homo sapiens"
+      }
+    }
+  },
+  "drugs": {
+    "rows": 1316001,
+    "columns": [
+      "study_id",
+      "study_source",
+      "drug_moa_id",
+      "drug_name",
+      "rx_normalized_name",
+      "rx_source",
+      "rx_mapping_id",
+      "drugbank_name",
+      "drugbank_id",
+      "drugbank_mesh_id",
+      "drug_source",
+      "fda_approved",
+      "ema_approved",
+      "pmda_approved",
+      "drug_description"
+    ],
+    "column_stats": {
+      "study_id": {
+        "null_pct": 0.0,
+        "nunique": 516119,
+        "dtype": "str",
+        "sample": "NCT00000279"
+      },
+      "study_source": {
+        "null_pct": 0.0,
+        "nunique": 2,
+        "dtype": "str",
+        "sample": "ClinicalTrials.gov"
+      },
+      "drug_moa_id": {
+        "null_pct": 0.0,
+        "nunique": 2145,
+        "dtype": "str",
+        "sample": "704"
+      },
+      "drug_name": {
+        "null_pct": 0.0,
+        "nunique": 362942,
+        "dtype": "str",
+        "sample": "Clonidine"
+      },
+      "rx_normalized_name": {
+        "null_pct": 33.9,
+        "nunique": 41511,
+        "dtype": "str",
+        "sample": "Clonidine"
+      },
+      "rx_source": {
+        "null_pct": 33.9,
+        "nunique": 5,
+        "dtype": "str",
+        "sample": "RxNorm-Cache"
+      },
+      "rx_mapping_id": {
+        "null_pct": 34.1,
+        "nunique": 36341,
+        "dtype": "float64",
+        "sample": "2599.0"
+      },
+      "drugbank_name": {
+        "null_pct": 61.0,
+        "nunique": 8577,
+        "dtype": "str",
+        "sample": "Clonidine"
+      },
+      "drugbank_id": {
+        "null_pct": 61.0,
+        "nunique": 8577,
+        "dtype": "str",
+        "sample": "DB00575"
+      },
+      "drugbank_mesh_id": {
+        "null_pct": 100.0,
+        "nunique": 0,
+        "dtype": "float64",
+        "sample": null
+      },
+      "drug_source": {
+        "null_pct": 0.0,
+        "nunique": 88,
+        "dtype": "str",
+        "sample": "RxNorm-Cache+exact_primary"
+      },
+      "fda_approved": {
+        "null_pct": 0.0,
+        "nunique": 2,
+        "dtype": "bool",
+        "sample": "True"
+      },
+      "ema_approved": {
+        "null_pct": 0.0,
+        "nunique": 2,
+        "dtype": "bool",
+        "sample": "False"
+      },
+      "pmda_approved": {
+        "null_pct": 0.0,
+        "nunique": 2,
+        "dtype": "bool",
+        "sample": "False"
+      },
+      "drug_description": {
+        "null_pct": 3.7,
+        "nunique": 805668,
+        "dtype": "str",
+        "sample": "Niraparib treatment by mouth (oral)"
+      }
+    }
+  },
+  "endpoints": {
+    "rows": 1439146,
+    "columns": [
+      "study_id",
+      "study_source",
+      "primary_endpoint",
+      "primary_endpoint_domain",
+      "primary_endpoint_subdomain"
+    ],
+    "column_stats": {
+      "study_id": {
+        "null_pct": 0.0,
+        "nunique": 858183,
+        "dtype": "str",
+        "sample": "31266030"
+      },
+      "study_source": {
+        "null_pct": 0.0,
+        "nunique": 2,
+        "dtype": "str",
+        "sample": "PubMed"
+      },
+      "primary_endpoint": {
+        "null_pct": 0.0,
+        "nunique": 886672,
+        "dtype": "str",
+        "sample": "Cognitive flexibility (TMT-B time)"
+      },
+      "primary_endpoint_domain": {
+        "null_pct": 0.0,
+        "nunique": 16,
+        "dtype": "str",
+        "sample": "Physiological/clinical"
+      },
+      "primary_endpoint_subdomain": {
+        "null_pct": 15.2,
+        "nunique": 321,
+        "dtype": "str",
+        "sample": "Nervous system outcomes"
+      }
+    }
+  },
+  "outcomes": {
+    "rows": 524548,
+    "columns": [
+      "study_id",
+      "study_source",
+      "overall_status",
+      "outcome_type",
+      "why_terminated"
+    ],
+    "column_stats": {
+      "study_id": {
+        "null_pct": 0.0,
+        "nunique": 524548,
+        "dtype": "str",
+        "sample": "NCT02105662"
+      },
+      "study_source": {
+        "null_pct": 0.0,
+        "nunique": 1,
+        "dtype": "str",
+        "sample": "ClinicalTrials.gov"
+      },
+      "overall_status": {
+        "null_pct": 0.0,
+        "nunique": 13,
+        "dtype": "str",
+        "sample": "completed"
+      },
+      "outcome_type": {
+        "null_pct": 0.0,
+        "nunique": 20,
+        "dtype": "str",
+        "sample": "completed, positive outcome/primary endpoint(s) met"
+      },
+      "why_terminated": {
+        "null_pct": 0.0,
+        "nunique": 29481,
+        "dtype": "str",
+        "sample": ""
+      }
+    }
+  },
+  "relations": {
+    "rows": 940582,
+    "columns": [
+      "head_id",
+      "head_type",
+      "tail_id",
+      "tail_type",
+      "relation_type"
+    ],
+    "column_stats": {
+      "head_id": {
+        "null_pct": 0.0,
+        "nunique": 179819,
+        "dtype": "str",
+        "sample": "15897530"
+      },
+      "head_type": {
+        "null_pct": 0.0,
+        "nunique": 2,
+        "dtype": "str",
+        "sample": "PubMed"
+      },
+      "tail_id": {
+        "null_pct": 0.0,
+        "nunique": 567537,
+        "dtype": "str",
+        "sample": "NCT00098384"
+      },
+      "tail_type": {
+        "null_pct": 0.0,
+        "nunique": 10,
+        "dtype": "str",
+        "sample": "ClinicalTrials.gov"
+      },
+      "relation_type": {
+        "null_pct": 0.0,
+        "nunique": 4,
+        "dtype": "str",
+        "sample": "linked_to"
+      }
+    }
+  },
+  "results": {
+    "rows": 4472598,
+    "columns": [
+      "study_id",
+      "study_source",
+      "population",
+      "interventions",
+      "outcomes",
+      "group_type"
+    ],
+    "column_stats": {
+      "study_id": {
+        "null_pct": 0.0,
+        "nunique": 875060,
+        "dtype": "str",
+        "sample": "31266030"
+      },
+      "study_source": {
+        "null_pct": 0.0,
+        "nunique": 2,
+        "dtype": "str",
+        "sample": "PubMed"
+      },
+      "population": {
+        "null_pct": 0.0,
+        "nunique": 856470,
+        "dtype": "str",
+        "sample": "Eight patients with high-functioning autism spectrum disorder (HF-ASD) with dysexecutive syndrome."
+      },
+      "interventions": {
+        "null_pct": 0.1,
+        "nunique": 1812516,
+        "dtype": "str",
+        "sample": "Transcranial direct current stimulation (tDCS) at 2 mA for 15 minutes over the left dorsolateral pre"
+      },
+      "outcomes": {
+        "null_pct": 0.0,
+        "nunique": 4158838,
+        "dtype": "str",
+        "sample": "Significant improvement in initiation (TMT-A time: p = 0.018) and cognitive flexibility (TMT-B time:"
+      },
+      "group_type": {
+        "null_pct": 0.0,
+        "nunique": 2,
+        "dtype": "str",
+        "sample": "EXPERIMENTAL"
+      }
+    }
+  },
+  "studies": {
+    "rows": 1332141,
+    "columns": [
+      "study_id",
+      "study_source",
+      "trial_type",
+      "title",
+      "abstract",
+      "sponsor",
+      "start_year",
+      "recruitment_status",
+      "phase",
+      "actual_accrual",
+      "target_accrual",
+      "min_age",
+      "max_age",
+      "min_age_unit",
+      "max_age_unit",
+      "sex",
+      "healthy_volunteers"
+    ],
+    "column_stats": {
+      "study_id": {
+        "null_pct": 0.0,
+        "nunique": 1329796,
+        "dtype": "str",
+        "sample": "NCT00459173"
+      },
+      "study_source": {
+        "null_pct": 0.0,
+        "nunique": 2,
+        "dtype": "str",
+        "sample": "ClinicalTrials.gov"
+      },
+      "trial_type": {
+        "null_pct": 0.1,
+        "nunique": 4,
+        "dtype": "str",
+        "sample": "INTERVENTIONAL"
+      },
+      "title": {
+        "null_pct": 0.0,
+        "nunique": 1327790,
+        "dtype": "str",
+        "sample": "Comparison of the Efficacy and Safety of 2 Oral Doses of Rimonabant, 5 mg/Day or 20 mg/Day, Versus P"
+      },
+      "abstract": {
+        "null_pct": 0.4,
+        "nunique": 1323935,
+        "dtype": "str",
+        "sample": "The primary study objective is to evaluate the efficacy of 2 dose levels of rimonabant (5 mg and 20 "
+      },
+      "sponsor": {
+        "null_pct": 0.0,
+        "nunique": 45052,
+        "dtype": "str",
+        "sample": "Sanofi"
+      },
+      "start_year": {
+        "null_pct": 61.0,
+        "nunique": 79,
+        "dtype": "Int64",
+        "sample": "2002"
+      },
+      "recruitment_status": {
+        "null_pct": 0.0,
+        "nunique": 15,
+        "dtype": "str",
+        "sample": "COMPLETED"
+      },
+      "phase": {
+        "null_pct": 80.5,
+        "nunique": 9,
+        "dtype": "str",
+        "sample": "PHASE3"
+      },
+      "actual_accrual": {
+        "null_pct": 81.2,
+        "nunique": 5642,
+        "dtype": "Int64",
+        "sample": "74"
+      },
+      "target_accrual": {
+        "null_pct": 61.1,
+        "nunique": 8608,
+        "dtype": "Int64",
+        "sample": "4850"
+      },
+      "min_age": {
+        "null_pct": 100.0,
+        "nunique": 0,
+        "dtype": "float64",
+        "sample": null
+      },
+      "max_age": {
+        "null_pct": 100.0,
+        "nunique": 0,
+        "dtype": "float64",
+        "sample": null
+      },
+      "min_age_unit": {
+        "null_pct": 39.4,
+        "nunique": 1,
+        "dtype": "str",
+        "sample": ""
+      },
+      "max_age_unit": {
+        "null_pct": 39.4,
+        "nunique": 1,
+        "dtype": "str",
+        "sample": ""
+      },
+      "sex": {
+        "null_pct": 0.1,
+        "nunique": 4,
+        "dtype": "str",
+        "sample": "ALL"
+      },
+      "healthy_volunteers": {
+        "null_pct": 1.0,
+        "nunique": 3,
+        "dtype": "str",
+        "sample": "f"
+      }
+    }
+  }
+}

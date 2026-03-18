@@ -1,0 +1,34 @@
+column,source,derivation,phase,notes
+drug_name,TrialPanorama drugs table,Title-cased and cleaned (placebo/noise removed),1,Primary key after aggregation
+drug_moa_id,TrialPanorama drug_moa table,Direct from source; -1 means no MoA mapping exists,1,Many missing — could enrich via DrugBank API
+drug_description,TrialPanorama drug_moa table,Direct from source; cleaned to remove numeric-only and nonsense values,1,Often missing or low quality
+rx_normalized_name,TrialPanorama drugs table,Direct from source (RxNorm column if available),1,
+fda_approved,TrialPanorama drugs table,Boolean; max across all trials for a drug,1,
+ema_approved,TrialPanorama drugs table,Boolean; max across all trials for a drug,1,
+pmda_approved,TrialPanorama drugs table,Boolean; max across all trials for a drug,1,
+nct_ids,TrialPanorama studies table,Semicolon-joined unique NCT IDs (max 15 per drug),1,Only ClinicalTrials.gov IDs start with NCT
+trial_phases,TrialPanorama studies table,Semicolon-joined normalized phases (I/II/III/IV),1,Normalized via PHASE_MAP in config.py
+num_trials,TrialPanorama studies table,Count of unique study_ids per drug,1,
+current_statuses,TrialPanorama studies table,Semicolon-joined normalized statuses,1,
+disease_indications,TrialPanorama conditions table,Semicolon-joined disease names per drug,1,
+age_range,TrialPanorama studies table,Min-max age eligibility concatenated,1,
+sex,TrialPanorama studies table,Normalized to Male/Female/All,1,
+total_sample_size,TrialPanorama studies table,Sum of enrollment counts across all trials for a drug,1,Dropped in final cleanup (script 13)
+dose_range,TrialPanorama disposition table,Regex-parsed from intervention text; min-max across trials,1,Parsed via utils.parse_dose_from_text()
+dose_unit,TrialPanorama disposition table,Regex-parsed from intervention text (mg/mg/kg/etc),1,
+routes,TrialPanorama disposition table,Regex-matched from intervention text (IV/Oral/SC/etc),1,Pattern dict in config.ROUTE_PATTERNS
+frequencies,TrialPanorama disposition table,Regex-matched from intervention text (QD/BID/weekly/etc),1,Pattern dict in config.FREQUENCY_PATTERNS
+is_used_in_combination,TrialPanorama disposition table,True if >1 drug arm per study,1,
+adverse_event_names,TrialPanorama adverse_events table,Semicolon-joined cleaned AE names,1,
+ae_frequency_data,TrialPanorama adverse_events table,JSON array of {name/frequency_pct/grade} per AE,1,Top 20 AEs by frequency
+severity_grades,TrialPanorama adverse_events table / PaperQA,JSON dict of grade counts from registry; enriched by PaperQA,1+2,PaperQA asks for CTCAE grade distribution from papers
+primary_toxic_organ_system,Derived from adverse_event_names,Mode organ system via keyword matching against ORGAN_SYSTEM_KEYWORDS,1,Heuristic mapping ~200 keywords to 13 organ systems
+high_grade_toxicity_present,Derived from adverse_events,True if any CTCAE grade >= 3 toxicity reported,1,
+has_dlt,PaperQA (from publications),LLM query: 'Were any DLTs reported for {drug}?' → Yes/No/Not reported,2,Requires full-text PDF for reliable answers
+dlt_description,PaperQA (from publications),LLM query: 'What DLTs were reported for {drug}?',2,
+mtd_value,PaperQA (from publications),LLM query: 'What was the MTD for {drug}?' → numeric + units,2,Usually only in Phase I papers
+rp2d_value,PaperQA (from publications),LLM query: 'What was the RP2D for {drug}?' → numeric + units,2,
+dose_toxicity_pattern,PaperQA (from publications),LLM query: 'Describe the dose-toxicity relationship for {drug}',2,
+source_type,Derived from pmid_or_doi,literature_linked if PMID/DOI exists; else registry_only,1,
+pmid_or_doi,TrialPanorama relations table,First PMID or DOI found across trial's references,1,Dropped in final cleanup (script 13)
+pdf_source,Script 12 (PDF download pipeline),"Best source used: pmc / unpaywall / institutional / abstract_only",2,Indicates data quality — abstract_only means Phase 2 fields are less reliable
